@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="widht=device-width, initial-scale=1.0">
+        <title>Mayra Dos Santos Silva - Portfólio</title>
+        <meta name="description" content="Portfólio de projetos de desenvolvimento de sistemas.">
+        <link rel="preconnect" href="https://fonts.googleapis.com"&gt;>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+
+        <div class="granulado"></div>
+
+                 <!--===================== Navegaçaõ =======================-->
+        <header class="navegacao" id="navegacao">
+            <div class="navegacao__conteudo">
+                <a href="#topo" class="navegacao__marca">
+                    <span class="navegacao__marca-icone">&lt;/&gt;</span>
+                    <span class="navegacao__marca-nome"> Mayra Dos Santos Silva</span>
+
+
+                </a>
+                <nav class="navegacao__links" id="menu-links">
+                    <a href="#sobre">Sobre</a>
+                    <a href="#projetos">Projetos</a>
+                    <a href="#habilidades">Skills</a>
+                    <a href="#contato">Contato</a>
+                </nav>
+
+
+            <div class="navegacao__acoes">
+                <button class="alternar-tema" id="alternar-tema" aria-label="Alterna tema claro/escuro" title="Alterna tema">
+                    <svg class="icone icone--sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+                    <svg class="icone icone--lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5z"/></svg>
+                </button>
+                <button class="navegacao__hamburguer" id="menu-hamburguer" aria-label="Abrir menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            </div>
+
+
+        </header>
+
+
+        <main id="topo">    
+             <!--========================== Destaque =================================-->
+
+            <section class="destaque" id="destaque">
+                <div class="destaque__conteudo">
+                    <p class="destaque__status" id="destaque__status">
+                        <span class="destaque__status-ponto"></span>
+                        <span id="texto-status">Disponível para projetos</span>
+                    </p>
+
+
+                    <h1 class="destaque__titulo">
+                        Olá, eu sou <span class="destaque__titulo-nome" id="destaque-nome">Mayra Dos Santos Silva</span>
+                    </h1>
+                    <p class="destaque__cargo">
+                        <span id="texto-cargo"></span> <span class="dsetaque__cursor" aria-hidden="true">|</span>
+                    </p>
+
+
+                    <p class="destaque__bio" id="destaque-bio">
+                        Eu me chamo Mayra Dos Santos Silva, estudo Desenvolvimento De Sistemas, gosto de criar projeto em Front-end.
+                    </p>
+
+
+                    <div class="destaque__acoes">
+                        <a href="#projetos" class="botao botao--principal">Ver Projetos</a>
+                        <a href="#contato" class="botao botao--transparente">Falar Comigo</a>
+                    </div>
+                    <ul class="destaque__redes" id="destaque-redes"></ul>
+                </div>
+
+
+                <div class="destaque__log" aria-hidden="true">
+                    <div class="destaque__log-linha"><span>~</span> build_log --tail</div>
+                    <div class="destaque__log-linha" id="linha-log-1"></div>
+                    <div class="destaque__log-linha" id="linha-log-2"></div>
+                    <div class="destaque__log-linha" id="linha-log-3"></div>
+                    <div class="destaque__log-linha destaque__log--piscar"><span class="destaque__log-cursor">&#x258D</span></div>
+                </div>
+            </section>
+              <!--======================== Sobre ======================-->
+
+            <section class="sobre" id="sobre">
+                <div class="cabecalho-secao">
+                    <h2>Sobre mim</h2>
+                    <p class="cabecalho-secao_subtitulo" id="sobre-subtitulo">
+                        Um pouco da minha trajetória até aqui.
+                    </p>
+                </div>
+
+                <div class="sobre_grade">
+                    <div class="sobre_foto">
+                        <div class="sobre_foto-moldura" id="sobre-foto">
+                            <span><img src="image.mayra.jpeg"></span>
+                        </div>
+                    </div>
+
+                <div class="sobre_texto">
+                    <p id="sobre-paragrafo-1">
+                        Curso Tecnico de Desenvolvimento de Sistema integrado com o Ensino Médio, na escola
+                        como comecei foi pelo Front-end no desenvolvimento de sistemas, o que me motivou foi trabalha com projetos em equipe ou até mesmo solo.
+                         
+                    </p>
+                    <p id="sobre-pargrafo-2">
+                        Agora no momento procuro o primeiro emprego, mas, não vou seguir nessa área de Desenvolvimento de Sistemas meus planos são outros.
+                        Durante o curso fui aprendendo  muito sob Front-end e vários projetos trabalhados na escola.
+                    
+                    </p>
+                    <ul class="sobre_linha-tempo" id="sobre-linha-tempo"></ul>
+                 </div>
+                </div>
+
+            </section>
+            <!--===============================Projetos=====================================-->
+            <section class="projetos" id="projetos">
+                <div class="cabecalho-secao">
+                    <h2>Projetos</h2>
+                    <p class="cabecalho-secao_subtitulo">Registro cronológio do que venho construindo</p>
+                </div>
+
+                <div class="projetos__filtros" id="projetos-filtros"></div>
+
+                <div class="projetos__linha-tempo" id="projetos-linha-tempo"></div>
+            </section>
+
+            <!--===================================HABILIDADE==================================-->
+
+            <section class="habilidades" id="habilidades">
+                <div class="cabecalho-secao">
+                    <h2>Skills</h2>
+                    <p class="cabecalho-secao_subtitulo">Tecnologias e ferramentas que uso no dia a dia.</p>
+                </div>
+
+                <div class="habilidades_grupos" id="habilidades-grupos"></div>
+            </section>
+
+        </main>
+             <!--==================================CONTATO / RODAPÉ=====================================-->
+        <footer class="contato" id="contato">
+            <div class="contato_conteudo">
+                <h2>Vamos conversar?</h2>
+                <p>Me chama por qualquer um dos canais abaixo.</p>
+            
+                <div class="contato_acoes">
+                  <button class="botao botao--principal" id="copiar-email">
+                    <span id="copiar-email-texto">Copiar e-mail</span>
+                  </button>
+                  <a href="#" class="botao botao--transparente" id="contato-curriculo">Baixar currículo</a>
+                </div>
+            
+                <ul class="contato_redes" id="contato-redes"></ul>
+            
+                <p class="contato_rodape-nota">
+                  <span id="rodape-nome">Mayra</span>
+                  <span id="rodape-ano"></span>
+                </p>
+              </div>
+            
+              <button class="voltar-topo" id="voltar-topo" aria-label="Voltar ao topo">&#x2191</button>
+            </footer>
+            
+            <script src="script.js"></script>
+
+
+    </body>
+</html>
